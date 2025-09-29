@@ -1,0 +1,363 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+}
+body{
+    background-color: #0A183D;
+    height: 100vh;
+    font-family: 'Open Sans';
+}
+h2{
+    font-size: 6rem;
+    color: white;
+}
+h4{
+    font-size: 2.5rem;
+    color: white;
+}
+p{
+    font-size: 1.6rem;
+    color: #c1c1c1;
+    line-height: 1.8;
+}
+h2.dark,h4.dark,p.dark{
+    color: #0A183D;
+}
+
+.commonlayout{
+    padding: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.whitebg{
+    background-color: white;
+}
+.redclr{
+    color: #fe0058;
+}
+.downloadbtn{
+    background-color: #fe0058;
+    padding: 2.25rem 4.5rem;
+    font-size: 1.6rem;
+    border-radius: 30px;
+    font-size: 1.4rem;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-right: 35px;
+}
+.freetrailbtn{
+    background-color: #383870;
+    font-weight: 500;
+    padding: 2.25rem 4.5rem;
+    font-size: 1.6rem;
+    border-radius: 30px;
+    font-size: 1.4rem;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.Explore{
+    background-color: #fe0058;
+    padding: 2.25rem 4.5rem;
+    font-size: 1.6rem;
+    border-radius: 30px;
+    font-size: 1.4rem;
+    color: white;
+    border: 0;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+.flexbasis{
+    flex: 40%;
+}
+nav{
+    background-color: #0A182D;
+    }
+.mobilelogo,.navbar-mobile{
+    display: none;
+}
+.bar{
+    display: none;
+    font-size: 25px;
+    color: white;
+}
+nav{
+    position: fixed;
+    top: 0;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    z-index: 2;
+    padding-bottom: -40px;
+}
+.navleft{
+    position: relative;
+    left: 20px;
+}
+ul{
+    display: flex;
+    list-style: none;
+}
+li{
+    margin-right: 60px;
+    
+}
+li a{
+    text-decoration: none;
+     color: #c1c1c1;
+     font-size: 20px;
+     position: relative;
+     top: 35px;
+     right: -100px;
+}
+span a{
+    text-decoration: none;
+    color: #c1c1c1;
+     font-size: 20px;
+     position: relative;
+     top: 35px;
+}
+.spp{
+color: #c1c1c1;
+font-size: 20px;
+position: relative;
+top: 35px;
+}
+.signupbtn{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    padding: 15px 10px;
+    border-radius: 30px;
+    border: 0;
+    cursor: pointer;
+    font-size: 1.5rem;
+    margin-left: 20px;
+    position: relative;
+    top: -10px;
+    font-size: 2rem;
+    }
+.signupbtn:hover{
+    transition-delay: 0.15s;
+    background-color: #0A182D;
+    color: white
+}
+.navright{
+    display: flex;
+    position: relative;
+    right: -180px;
+}
+nav a:hover{
+    cursor: pointer;
+    color: white;
+    font-weight: 400;
+    }
+.section1{
+        margin-top: 7rem;
+    }
+.section1 h1,.section1 span{
+    font-size: 70px;
+}
+.section1 h1{
+    color: white;
+    margin-bottom: 30px;
+}
+.section1 p{
+    font-size:15px ;
+    margin-bottom: 50px;
+}
+.section2-right p{
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.section3{
+    background-image: url(Images/Music-bg.webp);
+    background-size: cover;
+}
+.section3divs{
+    display: flex;
+    justify-content: space-evenly;
+}
+.section3divbox{
+    margin-right: 2rem;
+}
+.section3divbox h4{
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    position: relative;
+}
+.section3divbox img{
+    position: relative;
+    right: -25px;
+}
+.section3divbox::before{
+    content: '';
+    background-color: #fe0058;
+    height: 50px;
+    width: 50px;
+    position: absolute;
+    border-radius: 30px;
+}
+.sec4content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sec4div{
+   
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    margin-left: 50px;
+    margin-top: 50px;
+    
+}
+.sec4img figcaption{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+.sec4img img{
+    border-radius: 25px;
+}
+.section-5-left h4{
+    margin-top: 2rem;
+}
+.section-5-left p{
+    margin-top: 20px;
+    margin-bottom: 5rem;
+}
+.trynow{
+    padding: 15px 25px;
+    border-radius: 25px;
+    background-color: #fe0058;
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.section-5-left{
+    margin-right: 9rem;
+}
+.section-5-right{
+    margin-left: 15rem;
+    background-color: #1C294A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+    border-radius: 3rem;
+}
+.sec5-right p{
+    margin-bottom: 30px;
+}
+.section6-div1{
+    text-align: center;
+}
+.section6-div2{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.section6-div2 figcaption{
+    margin-top: 2rem;
+}
+.section6-div1 p{
+    font-size: 1.9rem;
+}
+.section6-div2 img{
+    border-radius: 150px;
+    border: 0;
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start ;
+    padding: 5rem;
+}
+.footer h5{
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+}
+.footer a{
+    text-decoration: none;
+    color: #c1c1c1;
+    margin-bottom: 10px;
+}
+.footer a:hover{
+    text-decoration: underline;
+    color: #fff;
+    font-weight: bold;
+}
+.footerdiv p{
+    font-size: 12px;
+    margin-top: -20px;
+}
+.footer img{
+position: relative;
+left: -22px;
+}
+.footericons i{
+    color: #c1c1c1;
+    background-color:#0A183D;
+    font-size: 2rem;
+    margin-right: 25px;
+    margin-top: 2rem;
+}
+.footericons i:hover{
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 0 26px;
+}
+.footerdiv{
+    position: relative;
+    top: -25px;
+}
+button:hover{
+    box-shadow: 0 0 6px;
+}
+button:active{
+    transform: scale(0.98);
+}
+.sec4div img:hover{
+    transform: scale(1.02);
+    transition: transform 0.1s ease-in;
+    box-shadow: 0 0 16px;
+}
+/*media queries*/
+@media screen and (max-width:991px) {
+    .flexbasis{
+        flex-basis: 100%;
+    }
+    .navmiddle,.navright{
+        display: none;
+    }
+    nav{
+        padding: 1rem;
+    }
+    .bar{
+        display: block;
+        color: white;
+        vertical-align: middle;
+        font-size: 35px;
+        padding: 30px 20px 0px 0px;
+    }
+    .bar:hover + .navbar-mobile{
+        display: block;
+    }
+}
